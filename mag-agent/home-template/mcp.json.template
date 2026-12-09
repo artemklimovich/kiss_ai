@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "browseros": {
+      "type": "http",
+      "url": "http://127.0.0.1:9210/mcp"
+    },
+    "magmaster": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "C:/путь/к/magmaster/mcp-server.cjs"
+      ],
+      "env": {
+        "MAG_MASTER_API_URL": "https://app.magaicrm.ru/api",
+        "MAGMASTER_USER_API_KEY": "<ЛИЧНЫЙ_КЛЮЧ_API_ИЗ_MAG_MASTER>",
+        "MAGMASTER_WORKSPACE_PATH": "C:/путь/к/magmaster"
+      }
+    }
+  }
+}

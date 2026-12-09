@@ -1,0 +1,20 @@
+/*
+ * MAG Agent skin. Loaded as the LAST stylesheet of the chat page, so the
+ * rules here override the stock look. Palette tokens must be set on BOTH
+ * :root and body.remote-chat (the chat page re-derives every token from
+ * the theme palette on body.remote-chat, where a :root value alone is
+ * shadowed).
+ */
+
+:root,
+body.remote-chat {
+  --accent: #10b981;
+}
+
+#welcome h2::before {
+  content: url("kiss-icon.svg");
+  display: block;
+  width: 96px;
+  height: 96px;
+  margin: 0 auto var(--space-3);
+}

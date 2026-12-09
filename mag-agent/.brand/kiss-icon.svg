@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img" aria-label="MAG Agent app icon">
+  <rect x="0" y="0" width="100" height="100" rx="21" fill="#141C2E"/>
+  <text x="50" y="56" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="30" fill="#FFFFFF">MAG</text>
+  <rect x="19" y="75" width="62" height="4" rx="2" fill="#34D399"/>
+</svg>

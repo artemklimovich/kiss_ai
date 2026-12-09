@@ -1,0 +1,15 @@
+# Ключи и личные данные — никогда не коммитить
+home-template/mcp.json
+home-template/MY_MODELS.local.json
+*.local.json
+.env
+.env.*
+
+# Установленный агент и его состояние (ставятся скриптами/install.sh)
+.mag/
+kiss_ai/
+
+# Временные файлы
+.tmp-*
+*~
+Thumbs.db

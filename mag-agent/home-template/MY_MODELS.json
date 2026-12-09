@@ -1,0 +1,17 @@
+{
+  "_documentation": [
+    "MY_MODELS.json — личный реестр моделей MAG Agent.",
+    "Записи здесь переопределяют совпадающие ключи из MODEL_INFO.json,",
+    "новые ключи добавляются. Ключ верхнего уровня, начинающийся с '_', — комментарий.",
+    "Ключ api_key вставьте свой (RouterAI). В репозиторий реальный ключ не кладите:"
+  ],
+  "z-ai/glm-5.4": {
+    "context_length": 524288,
+    "input_price_per_1M": 0.0,
+    "output_price_per_1M": 0.0,
+    "fc": true,
+    "gen": true,
+    "endpoint": "https://routerai.ru/api/v1",
+    "api_key": "<ВАШ_КЛЮЧ_ROUTERAI>"
+  }
+}
